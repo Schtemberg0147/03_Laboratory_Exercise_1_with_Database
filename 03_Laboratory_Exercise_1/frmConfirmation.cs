@@ -25,7 +25,8 @@ namespace _03_Laboratory_Exercise_1
         {
             //Once submit is clicked, all data from the student information class will be inserted to the database
             AddStudentRecordsToDatabase(StudentInformationClass.SetStudentNo, StudentInformationClass.SetProgram, StudentInformationClass.SetFullName,
-                StudentInformationClass.SetAge, StudentInformationClass.SetGender.ToString(), StudentInformationClass.SetBirthday, $"+63{StudentInformationClass.SetContactNo.ToString()}");
+                StudentInformationClass.SetAge, StudentInformationClass.SetGender.ToString(), StudentInformationClass.SetBirthday, 
+                $"+63{StudentInformationClass.SetContactNo.ToString()}");
         }
 
         private void frmConfirmation_Load(object sender, EventArgs e)
